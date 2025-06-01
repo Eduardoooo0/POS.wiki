@@ -5,7 +5,6 @@
 * Python 
 * FastAPI  
 * Uvicorn
-* XXX
 
 **Descrição**: Implementação de uma API REST utilizando Python com o framework FastAPI, executada com o servidor ASGI Uvicorn.   
 **Objetivo**: XXXXX.
