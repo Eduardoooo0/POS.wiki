@@ -26,14 +26,14 @@ Uma aplicação web que permite ao usuário pesquisar universidades usando dados
 
 ### 2.1 Funcionalidades Principais
 
-#### ✅ Funcionalidades já implementadas (30%):
+####Funcionalidades já implementadas (30%):
 
 * **Rota 1:** Buscar universidades por país (`/universidades/pais`)
 * **Rota 2:** Buscar universidades por nome (`/universidades/nome`)
 
 ---
 
-### 🛠️ Funcionalidades futuras planejadas:
+###Funcionalidades futuras planejadas:
 
 * **Rota 3:** Buscar universidades brasileiras (`/universidades/brasil`) e aplicar filtros locais por:
 
@@ -61,7 +61,7 @@ unisearch/
 
 ## 3. Etapas de Entrega (Cronograma Detalhado)
 
-**Etapa 1 (✅ atual – 30%)**
+**Etapa 1 (atual – 30%)**
 
 * Definição do escopo e estrutura do projeto
 * Implementação das rotas básicas de busca por país e nome
