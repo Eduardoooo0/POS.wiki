@@ -87,3 +87,4 @@ unisearch/
 
 ## 4. Diagramas
 
+![Diagrama de casos de uso](diagrama_caso_uso.jpeg)
