@@ -87,4 +87,4 @@ unisearch/
 
 ## 4. Diagramas
 
-![Diagrama de casos de uso](diagrama_caso_uso.jpeg)
+![Diagrama de casos de uso]("C:\Users\Eduardo\Downloads\diagrama_caso_uso.jpeg")
