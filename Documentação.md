@@ -84,7 +84,3 @@ unisearch/
 **Etapa 5**
 
 * Deploy e documentação final
-
-## 4. Diagramas
-
-* [Diagramas](Diagramas)
