@@ -43,6 +43,7 @@ Uma aplicação web que permite ao usuário pesquisar universidades usando dados
 * **Rota 4:** Marcar universidades como favoritas (com persistência em banco ou JSON)
 * **Rota 5:** Integração com RESTCountries para exibir dados extras do país
 * **Rota 6:** Armazenar dados localmente (cache) para permitir filtragens mais avançadas
+* **Rota 7:** Interface web simples com busca interativa (React ou HTML+JS
 
 ---
 
