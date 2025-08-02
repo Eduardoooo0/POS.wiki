@@ -52,6 +52,8 @@ Uma aplicação web que permite ao usuário pesquisar universidades usando dados
 unisearch/
 ├── main.py          # Inicia o app FastAPI
 ├── api.py           # Define as rotas da aplicação
+├── consumir.py      # Mini aplicação com requests
+├── searches.py      # Funções da mini aplicação
 ├── models.py        # Modelos Pydantic
 ├── services.py      # Funções auxiliares e consumo da API externa
 ├── requirements.txt # Dependências
